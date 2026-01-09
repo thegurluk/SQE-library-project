@@ -1,0 +1,77 @@
+{
+    "RequestItems": {
+        "ReadingLists": [
+            {
+                "PutRequest": {
+                    "Item": {
+                        "userId": {
+                            "S": "1"
+                        },
+                        "id": {
+                            "S": "1"
+                        },
+                        "name": {
+                            "S": "Summer Reading 2024"
+                        },
+                        "description": {
+                            "S": "Books to read during summer vacation"
+                        },
+                        "bookIds": {
+                            "L": [
+                                {
+                                    "S": "1"
+                                },
+                                {
+                                    "S": "2"
+                                },
+                                {
+                                    "S": "4"
+                                }
+                            ]
+                        },
+                        "createdAt": {
+                            "S": "2024-06-01T10:00:00Z"
+                        },
+                        "updatedAt": {
+                            "S": "2024-06-15T14:30:00Z"
+                        }
+                    }
+                }
+            },
+            {
+                "PutRequest": {
+                    "Item": {
+                        "userId": {
+                            "S": "1"
+                        },
+                        "id": {
+                            "S": "2"
+                        },
+                        "name": {
+                            "S": "Sci-Fi Favorites"
+                        },
+                        "description": {
+                            "S": "My favorite science fiction novels"
+                        },
+                        "bookIds": {
+                            "L": [
+                                {
+                                    "S": "2"
+                                },
+                                {
+                                    "S": "7"
+                                }
+                            ]
+                        },
+                        "createdAt": {
+                            "S": "2024-05-10T10:00:00Z"
+                        },
+                        "updatedAt": {
+                            "S": "2024-05-10T10:00:00Z"
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}
